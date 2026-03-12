@@ -1,0 +1,42 @@
+# Core Data Science Libraries
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+xgboost
+catboost
+lightgbm
+
+# Imbalanced Learning
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Model Persistence
+joblib
+
+# Deep Learning
+tensorflow
+torch
+pytorch-tabnet
+
+# Deployment
+streamlit
+flask
+fastapi
+
+# Utilities
+scipy
+tqdm
+
+# Jupyter Notebooks
+jupyter
+notebook
+ipywidgets
+
+# Additional Tools
+openpyxl
